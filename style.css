@@ -1,0 +1,10 @@
+:root{color-scheme:light;font-family:system-ui,"Microsoft YaHei UI",sans-serif;background:#f0f4fb;color:#152847}
+*{box-sizing:border-box}body{margin:0}main{width:min(100% - 24px,560px);margin:16px auto 32px}
+.prize{background:#182a4c;color:white;overflow:hidden;border-radius:22px;box-shadow:0 8px 24px #13284916}
+.prize.jackpot{background:#272117}.top{padding:19px 21px 16px}.top p{margin:0;color:#badef8;font-size:.76rem;font-weight:800;letter-spacing:.11em}.jackpot .top p{color:#fbd67b}
+h1{margin:5px 0 0;font-size:clamp(1.7rem,8vw,3.1rem);line-height:1.15}h1 span{white-space:nowrap;color:#badef8}.jackpot h1 span{color:#fbd67b}
+figure{margin:0;background:#b0c8f0;display:grid;place-items:center;overflow:hidden}.jackpot figure{background:#ffdfa1}
+img{display:block;width:100%;max-height:430px;object-fit:contain}.pixel{width:min(100%,384px);image-rendering:pixelated}
+.guide{background:white;margin-top:13px;border:1px solid #ced9eb;border-radius:18px;padding:19px 21px 22px}h2{font-size:1.29rem;margin:0 0 12px}
+ol{padding-left:1.45rem;margin:0}li{padding-left:.25rem;margin:.7rem 0;line-height:1.6}li::marker{font-weight:800;color:#2455a5}
+.hint{margin:.85rem 0 0;color:#475b7a;line-height:1.55;font-size:.9rem}code{font-family:ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
